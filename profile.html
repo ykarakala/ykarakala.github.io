@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Yugandhar — Career Timeline</title>
+<!--
+  Source of truth for KYR_timeline_profile.pdf. Edit this file, then run
+  ./build-pdfs.sh to regenerate the PDF. The build fails if it isn't 1 page.
+  Layout is a fixed 960x540pt slide, so keep each box's text within its box.
+  profile-icons.png is the icon row cropped from the original slide.
+  Fonts: Calibri (Microsoft Word's bundled copy on this Mac) for the PDF;
+  browsers without Calibri use Carlito (fonts/, same letter widths, OFL license).
+-->
+<style>
+@font-face { font-family: "TL Calibri"; font-weight: 400;
+  src: local("Calibri"), url("file:///Applications/Microsoft%20Word.app/Contents/Resources/DFonts/Calibri.ttf"), url("fonts/Carlito-Regular.ttf"); }
+@font-face { font-family: "TL Calibri"; font-weight: 700;
+  src: local("Calibri Bold"), url("file:///Applications/Microsoft%20Word.app/Contents/Resources/DFonts/Calibrib.ttf"), url("fonts/Carlito-Bold.ttf"); }
+
+@page { size: 960pt 540pt; margin: 0; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: "TL Calibri", Calibri, Carlito, "Helvetica Neue", Arial, sans-serif;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.slide { position: relative; width: 960pt; height: 540pt; overflow: hidden; background: #fff; }
+
+.title { position: absolute; left: 32pt; top: 31pt; font-size: 39pt; font-weight: 700; line-height: 1; color: #000; }
+.title span { color: #0070C0; }
+.title-bar { position: absolute; left: 20pt; top: 77pt; width: 297pt; height: 3pt; background: #4472C4; }
+
+.axis { position: absolute; left: 10pt; right: 0; top: 272.5pt; height: 1.5pt; background: #9DC3E6; }
+.dot { position: absolute; top: 266.5pt; width: 13pt; height: 13pt; margin-left: -6.5pt; border-radius: 50%; background: #4472C4; }
+.year { position: absolute; width: 60pt; margin-left: -30pt; text-align: center; font-size: 20.5pt; font-weight: 700; line-height: 1; color: #7030A0; }
+.year.up { top: 249pt; }
+.year.down { top: 284pt; }
+
+.link { position: absolute; width: 3pt; margin-left: -1.5pt;
+  background: repeating-linear-gradient(to bottom, #2F5597 0 3pt, transparent 3pt 8pt); }
+
+.box { position: absolute; background: #D0CECE; padding: 3pt 6pt 0 6pt; box-sizing: border-box; color: #000; }
+.box h3 { margin: 0 0 1pt; font-size: 17.5pt; font-weight: 700; line-height: 1.25; color: #203864; }
+.box div { font-size: 11.3pt; line-height: 14.6pt; }
+
+.icons { position: absolute; left: 0; top: 475pt; width: 960pt; height: 65pt; }
+.pdf-link { display: none; }
+
+/* Browser view only: scale the slide to fit the window. The PDF is unaffected. */
+@media screen {
+  html { background: #eef1f3; }
+  body { padding: 16px 0 24px; }
+  .pdf-link { display: block; max-width: 1280px; margin: 0 auto 10px; padding: 0 16px;
+              text-align: right; font-size: 14px; }
+  .pdf-link a { color: #1a8a7a; }
+  .frame { margin: 0 auto; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.12); }
+  .slide { transform-origin: top left; }
+}
+/* The PDF must always be the full-size slide, whatever the script did on screen. */
+@media print {
+  .frame { width: auto !important; height: auto !important; box-shadow: none; overflow: visible; }
+  .slide { transform: none !important; }
+}
+</style>
+</head>
+<body>
+<p class="pdf-link"><a href="index.html">← Portfolio</a> · <a href="KYR_timeline_profile.pdf" download>Download PDF</a></p>
+<div class="frame">
+<div class="slide">
+
+  <div class="title">ABOUT <span>Yugandhar</span></div>
+  <div class="title-bar"></div>
+
+  <div class="axis"></div>
+  <div class="dot" style="left: 31pt"></div>
+  <div class="dot" style="left: 220pt"></div>
+  <div class="dot" style="left: 362pt"></div>
+  <div class="dot" style="left: 505pt"></div>
+  <div class="dot" style="left: 708pt"></div>
+  <div class="dot" style="left: 900pt"></div>
+
+  <div class="year up"   style="left: 43pt">2001</div>
+  <div class="year down" style="left: 228pt">2007</div>
+  <div class="year up"   style="left: 375pt">2011</div>
+  <div class="year down" style="left: 506pt">2014</div>
+  <div class="year up"   style="left: 713pt">2020</div>
+  <div class="year down" style="left: 910pt">2025</div>
+
+  <div class="link" style="left: 112pt; top: 280pt; height: 26pt"></div>
+  <div class="link" style="left: 248pt; top: 250pt; height: 18pt"></div>
+  <div class="link" style="left: 434pt; top: 241pt; height: 29pt"></div>
+  <div class="link" style="left: 570pt; top: 277pt; height: 17pt"></div>
+  <div class="link" style="left: 761pt; top: 245pt; height: 22pt"></div>
+
+  <div class="box" style="left: 81pt; top: 103pt; width: 258pt; height: 145pt">
+    <h3>Senior Manager, EPS, NetApp</h3>
+    <div>• Defined KPI to measure Product Quality</div>
+    <div>• Simplify HA takeover and giveback feature</div>
+    <div>• OSSV (Open Systems SnapVault) backup and restore technology enablement</div>
+    <div>• Secondary storage data migration service</div>
+    <div>• Built a 30+ person team</div>
+    <div>• Support CAP program for executive escalations</div>
+    <div>• Support New Product Introduction (NPI) cycle</div>
+  </div>
+
+  <div class="box" style="left: 37pt; top: 307pt; width: 296pt; height: 130pt">
+    <h3>Senior Engineer, NAS, NetApp</h3>
+    <div>• Developed WAFL file system hardening features</div>
+    <div>• Automated HA Takeover/Giveback Infrastructure</div>
+    <div>• Architected pattern matching service for crashes</div>
+    <div>• AutoSupport Infrastructure for call-home service</div>
+    <div>• Availability telemetry metrics for 99.995%</div>
+    <div>• Data corruption analysis and hardening</div>
+    <div>• WAFL snapshot recovery and resiliency features</div>
+  </div>
+
+  <div class="box" style="left: 397pt; top: 81pt; width: 268pt; height: 157pt">
+    <h3>Director, CPE, NetApp</h3>
+    <div>• Enabled Dedupe guarantee program for $100M revenue</div>
+    <div>• Established ML automation service ($3M savings)</div>
+    <div>• 60+ team for 24x7 SRE Operations</div>
+    <div>• VMWare Integration and ecosystem applications</div>
+    <div>• ONTAP monthly patches and strategy</div>
+    <div>• ONTAP availability analytics and upgrade recommendations</div>
+    <div>• Own Build infrastructure and internal BUG system</div>
+  </div>
+
+  <div class="box" style="left: 677pt; top: 37pt; width: 270pt; height: 206pt">
+    <h3>Head of Engineering, AWS Aurora</h3>
+    <div>• Aurora MySQL Serverless v2 delivery, a $1B+ service business, with automatic pause and resume</div>
+    <div>• Lead SDM for multi-billion Aurora MySQL service</div>
+    <div>• Aurora MySQL Scale-out service feature (Beta)</div>
+    <div>• Parallel Export with 100–300x faster exports</div>
+    <div>• Enabled Aurora DB seeding for Redshift ZeroETL</div>
+    <div>• Zero-downtime upgrades for 10M+ DB servers</div>
+    <div>• Transactional minor version upgrades service</div>
+    <div>• AutoRCA virtual operator platform</div>
+    <div>• Foster AMS QA left-shift paradigm with CI/CDs</div>
+    <div>• DevOps and Canary automation infrastructure</div>
+    <div>• Lead 50+ SDEs (3 SDMs) at Aurora MySQL service</div>
+  </div>
+
+  <div class="box" style="left: 540pt; top: 295pt; width: 325pt; height: 174pt">
+    <h3>Senior Director, HCI Eng, NetApp</h3>
+    <div>• Ownership on $250M+ HCI software product revenue portfolio</div>
+    <div>• Managed 160+ engineers (2 Directors) in USA, EMEA, APAC</div>
+    <div>• Hybrid Cloud Control (HCC) as Mgmt Pane</div>
+    <div>• AWS log streaming service for Telemetry</div>
+    <div>• Cluster hotspot storage resiliency</div>
+    <div>• E2E cloud data migration using Data Fabric</div>
+    <div>• AIQ Performance Analytics Service (PAS)</div>
+    <div>• Seamless 1-click HCI cluster wide upgrades</div>
+    <div>• Storage Cloud Infra (PaaS) deployments for Azure and GCP</div>
+    <div>• DevOps and Canary automation infra</div>
+  </div>
+
+  <img class="icons" src="profile-icons.png" alt="NetApp, automation, cloud, growth, lifecycle, teams, AI/ML, serverless, Amazon Aurora, database and AWS icons">
+</div>
+</div>
+<script>
+  // Fit the fixed-size slide to the browser window (screen only).
+  (function () {
+    var frame = document.querySelector('.frame'), slide = document.querySelector('.slide');
+    function fit() {
+      if (!window.matchMedia('screen').matches) return;
+      var w = slide.offsetWidth, h = slide.offsetHeight;
+      var s = Math.min(1, (window.innerWidth - 32) / w);
+      slide.style.transform = 'scale(' + s + ')';
+      frame.style.width = (w * s) + 'px';
+      frame.style.height = (h * s) + 'px';
+    }
+    window.addEventListener('resize', fit);
+    window.addEventListener('load', fit);
+    fit();
+  })();
+</script>
+</body>
+</html>

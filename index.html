@@ -77,7 +77,7 @@
                     </div>
                     <div class="stat-item">
                         <span class="stat-number">$1B+</span>
-                        <span class="stat-label">Serverless Revenue</span>
+                        <span class="stat-label">Serverless Business</span>
                     </div>
                     <div class="stat-item">
                         <span class="stat-number">24x</span>
@@ -107,7 +107,7 @@
         <h2 class="section-title">About</h2>
         <p class="section-subtitle">Head of Engineering passionate about cloud databases, operational excellence, and building high-performing global teams</p>
         <div class="about-content">
-            <p>An accomplished leader with over 25 years of proven experience in building cloud infrastructure, compute, database, and storage technologies to drive a simplified user experience at scale. Prior to AWS, spent 21 years at NetApp including 17 years in leadership roles — most recently as Senior Director leading 200+ staff across Hyper Converged Infrastructure (HCI) Engineering with $1B business revenue, and before that building a global CPE organization of 160+ staff across APAC, EMEA, and Americas supporting NetApp's $6B enterprise primary storage business.</p>
+            <p>An accomplished leader with over 25 years of proven experience in building cloud infrastructure, compute, database, and storage technologies to drive a simplified user experience at scale. Prior to AWS, spent 21 years at NetApp including 17 years in leadership roles — most recently as Senior Director leading 160+ staff across APAC, EMEA, and the Americas in Hyper Converged Infrastructure (HCI) and SRE engineering, including a $250M+ HCI business, and before that leading a 60+ person CPE organization supporting NetApp's $6B enterprise primary storage business.</p>
             <p>Creates and fosters an environment that leads to a highly engaged and productive engineering workforce that lives the value of non-stop service. Manages diverse global teams by hiring and mentoring adept leaders and principal engineers to deliver customer-obsessed, highly available cloud services. Brings a quality-first mindset — instituted mini-COE frameworks, left-shift quality paradigms, and predictable version currency processes that raised the bar across the organization.</p>
             <p>Currently leading Aurora MySQL engineering at AWS, delivering serverless databases (Aurora Serverless v2 GA), Aurora MySQL 8.4 GA (first community MySQL LTS-aligned major version), zero-downtime upgrades, parallel query (PQ) processing, Parallel Exports (PE) for the larger data sets at the scale, Fast Restart (P99 &lt;5s), left-shift quality paradigm for developer productivity, MySQL version currency with predictable integration cycles, Aurora MySQL service infrastructure management, and AI/ML-driven operational excellence for millions of database instances worldwide. Pioneering an <strong>Agentic AI-First</strong> approach across the organization — delivering the Aurora MySQL + Kiro Powers integration, an RDS-wide Operational Excellence analytics platform adopted by 60+ teams, an LTTR/CIT customer ticket intelligence platform, and a Greedy-algorithm oncall scheduler — enabling natural language database operations, data-driven engineering prioritization, and fair global on-call coverage at AWS scale. Adept at handling Fortune-10 enterprise customer requirements and escalations with the customer obsession.</p>
         </div>
@@ -121,12 +121,12 @@
                 <span class="metric-label">Annual CapEx Savings</span>
             </div>
             <div class="metric-box">
-                <span class="metric-value">200+</span>
-                <span class="metric-label">Team Members Across APAC, EMEA & Americas</span>
+                <span class="metric-value">160+</span>
+                <span class="metric-label">Engineers Led at NetApp (APAC, EMEA & Americas)</span>
             </div>
             <div class="metric-box">
                 <span class="metric-value">10M+</span>
-                <span class="metric-label">Seamless Upgrades with Zero Downtime (ZD)</span>
+                <span class="metric-label">DB Servers Upgraded with Zero Downtime</span>
             </div>
             <div class="metric-box">
                 <span class="metric-value">60+</span>
@@ -134,7 +134,7 @@
             </div>
             <div class="metric-box">
                 <span class="metric-value">56%</span>
-                <span class="metric-label">Ops Burden Reduced (AI/ML)</span>
+                <span class="metric-label">Ops Burden Reduced (AutoRCA)</span>
             </div>
             <div class="metric-box">
                 <span class="metric-value">50+</span>
@@ -145,12 +145,12 @@
                 <span class="metric-label">CRs Delivered (AMS 3.05)</span>
             </div>
             <div class="metric-box">
-                <span class="metric-value">100-300x</span>
+                <span class="metric-value">100–300x</span>
                 <span class="metric-label">Faster Exports for ETL (Parallel Export)</span>
             </div>
             <div class="metric-box">
                 <span class="metric-value">24x</span>
-                <span class="metric-label">Faster Restarts (120s → 5s)</span>
+                <span class="metric-label">Faster Restarts (120s → &lt;5s at P99)</span>
             </div>
             <div class="metric-box">
                 <span class="metric-value">40%</span>
@@ -175,21 +175,22 @@
                 <span>📅 Dec 2021 – Present</span>
                 <span>🌎 Palo Alto, CA</span>
             </div>
+            <p style="font-weight: 600;">Lead 50+ engineers and 3 engineering managers in the SF Bay Area and Berlin</p>
             <ul>
-                <li>Delivered Aurora Serverless v2 GA — auto-scaling database with fine-grained 0.5 ACU increments, read replicas, Multi-AZ, and Global Database; up to 90% cost savings vs. peak provisioning</li>
+                <li>Delivered Aurora Serverless v2, helping build a $1B+ service business: fine-grained auto-scaling, automatic pause and resume (scale to zero), read replicas, Multi-AZ, and Global Database; up to 90% cost savings vs. peak provisioning</li>
                 <li>Partnered cross-functionally to enable in-place compute migration for 100K+ DB clusters from Serverless V1 to V2</li>
-                <li>Led Aurora MySQL Fast Restart — reduced engine restart times 24x (P98.5 &lt;5s, P99 &lt;10s)</li>
+                <li>Led Aurora MySQL Fast Restart, cutting engine restart time 24x for the slowest restarts (P99: 120s to under 5s) by deferring boot-time verification until after startup, with on-demand validation of memory-map contents</li>
                 <li>Delivered Parallel Export with 100–300x speed improvement leveraging Parallel Query for Redshift ZeroETL</li>
                 <li>Sponsored ZeroETL GA as release owner — certification, canary validation, and cross-functional launch alignment</li>
-                <li>Executed Zero Downtime upgrades in &lt;10s for millions of Aurora DB servers at P99; defined roadmap and success metrics</li>
+                <li>Executed Zero Downtime upgrades in &lt;10s at P99 for 10M+ Aurora DB servers; defined roadmap and success metrics</li>
                 <li>Shipped AMS 3.05.0 milestone — 3,000+ CRs, one-month version currency cycles, 100% test pass rate, zero exceptions</li>
                 <li>Owned fleet stability post Serverless v2 GA — drove three hardening patches, cut engine crashes 40%, resolved critical customer pain points</li>
-                <li>Tackled long-standing PageWriter memory overuse — sponsored optimization team, reduced storage node memory and CapEx by 28%</li>
+                <li>Sponsored the fix for long-standing page-write memory overuse on Aurora storage nodes: a 28% smaller memory footprint let each node host more 10 GB segments, cutting storage-node CapEx 28%</li>
                 <li>Built left-shift quality culture: automated check-in gates, commit-blame/revert, perf benchmarks, chaos testing, stress frameworks</li>
                 <li>Drove 150+ customer escalations to resolution including 50+ Fortune-10 enterprises — relentless customer obsession under pressure</li>
                 <li>Delivered LTTR, CR lifecycle, issue exposure, and Customer Tickets systems for data-driven engineering prioritization</li>
                 <li>Led JIRA transition — standardized metrics-driven workflows to boost developer experience and productivity</li>
-                <li>Deployed AI/ML infrastructure globally — reduced Aurora MySQL ops burden by 56%</li>
+                <li>Authored the 2024 virtual-operator strategy for RDS/Aurora and co-lead AutoRCA — a self-improving platform that resolves production incidents, crashes, and test failures autonomously, reducing Aurora MySQL ops burden 56%; championing its automated inner loop for test failures across the DBS organization, from triage to a reviewed fix</li>
                 <li>Saved $6M/year in CapEx through automated canary optimizations driven by end-to-end telemetry</li>
                 <li>Delivered Aurora MySQL + Kiro Powers integration — agentic AI-first approach enabling natural language database operations (data plane + control plane) and guided RDS → Aurora MySQL migrations with near-zero downtime; available one-click from Kiro IDE globally</li>
                 <li>Force-multiplied Aurora MySQL 8.4 GA — first community MySQL LTS-aligned major version, closing a 5-year version currency gap; 6+ month cross-geo effort spanning Bangalore, Berlin, Toronto, Seattle, and San Jose; raised the bar on quality, availability, and performance across a multi-billion dollar revenue stream</li>
@@ -197,24 +198,24 @@
                 <li>Built LTTR/CIT Intelligence Platform — Agentic AI-first system tracking customer issues, availability incidents, and auto-cut tickets daily; eliminated 30 min/ticket triage overhead at AWS scale; extended with builder contribution analytics layer for full accountability visibility</li>
                 <li>Engineered Agentic AI Oncall Scheduler — Greedy-algorithm follow-the-sun system with PTO/LOA awareness, self-service swap model, and fairness-balanced rotation across primary, secondary, and TE tiers; replaced weeks-long SDM-dependent scheduling with automated bi-weekly self-publishing; Python service with property-based test suite (hypothesis)</li>
                 <li>Stood up quality team for Aurora MySQL Limitless Database beta — multi-shard, multi-router scale-out architecture</li>
-                <li>Transitioned team to follow-the-sun on-call (8 hrs/site) — improved engineers' quality of life</li>
+                <li>Wrote the strategy for follow-the-sun on-call across the Aurora MySQL service and drove it with my teams in the SF Bay Area and Berlin and site leaders in Toronto, Bangalore, and Seattle, setting up training so engineers at every site could share 24-hour coverage in 8-hour shifts</li>
             </ul>
         </div>
 
         <div class="card" style="margin-bottom: 2rem;">
-            <h3>Senior Director, HCI/SRE Engineering</h3>
+            <h3>Senior Director, HCI Engineering</h3>
             <div class="project-meta">
                 <span>📍 NetApp, Inc</span>
                 <span>📅 Apr 2016 – Nov 2021</span>
                 <span>🌎 Sunnyvale, CA</span>
             </div>
+            <p style="font-weight: 600;">Led 160+ engineers through 2 directors across HCI and SRE engineering in the USA, EMEA, and APAC, including the 50+ HCI team (3 senior managers) behind a $250M+ business</p>
             <ul>
                 <li>Headed HCC solution for simplified scale-out deployments, automated upgrades, and continuous security updates</li>
                 <li>Enabled Hybrid Cloud Migrations from Private to Public Cloud using Cloud Volume ONTAP as Storage as a Service</li>
                 <li>Built AWS-based SaaS data log streaming service for Active IQ platform serving 8K+ HCI cluster deployments</li>
                 <li>Guided SRE Ops supporting HCI, Cloud Volume Services (Azure/GCP), and Cloud ONTAP (AWS)</li>
                 <li>Avoided 80% of cluster faults by predicting storage failures via SMART telemetry analytics</li>
-                <li>Operated $2B revenue portfolio for ONTAP maintenance delivery through product lifecycle</li>
                 <li>Reduced 90% of field regressions with left-shift automated QA through CI/CD</li>
                 <li>Achieved 5-9's availability through incident command control and quality deliverables culture</li>
             </ul>
@@ -227,7 +228,9 @@
                 <span>📅 Jan 2001 – Apr 2016</span>
                 <span>🌎 Sunnyvale, CA (multiple positions)</span>
             </div>
+            <p style="font-weight: 600;">As Director (2011–2016), led a 60+ person CPE organization running 24x7 SRE operations and supporting NetApp's $6B enterprise primary storage business</p>
             <ul>
+                <li>Operated $2B revenue portfolio for ONTAP maintenance delivery through product lifecycle</li>
                 <li>Introduced resiliency checksum feature into ONTAP file systems to prevent Data Unavailability and Data Loss incidents</li>
                 <li>Accelerated $100M additional revenue with Dedupe and Compression capacity calculator</li>
                 <li>Built AIQ Performance Analytics Service providing Grafana-based operational analytics</li>
@@ -260,7 +263,7 @@
             <p class="section-subtitle">Key AWS product and service launches and public references from my team's deliverables</p>
             <div class="card">
                 <h3>🚀 Aurora Serverless v2 — GA Launch (2022)</h3>
-                <p>Led the team that delivered Aurora Serverless v2 to general availability for Aurora MySQL. The service enables instant, nondisruptive scaling in fine-grained 0.5 ACU increments (starting at just 0.5 ACU up to 128 ACU), supporting up to 15 read replicas, Multi-AZ deployments, and Global Database — saving customers up to 90% compared to provisioning for peak load. Scaling happens in-place in milliseconds without failing over to a new instance, and scales down conservatively to protect buffer pool and cached pages.</p>
+                <p>Led the team that delivered Aurora Serverless v2 to general availability for Aurora MySQL. The service enables instant, nondisruptive scaling in fine-grained 0.5 ACU increments (starting at just 0.5 ACU up to 128 ACU), supporting up to 15 read replicas, Multi-AZ deployments, and Global Database — saving customers up to 90% compared to provisioning for peak load. Scaling happens in-place in milliseconds without failing over to a new instance, and scales down conservatively to protect buffer pool and cached pages. In 2024, it added scaling to zero: the database pauses when idle and resumes on the first connection.</p>
                 <div class="tech-tags" style="margin-bottom: 1.5rem;">
                     <span class="tech-tag">Aurora MySQL</span>
                     <span class="tech-tag">Aurora PostgreSQL</span>
@@ -349,13 +352,14 @@
 
             <div class="card" style="margin-top: 2rem;">
                 <h3>🚀 Aurora MySQL Fast Restart (2023)</h3>
-                <p>Led the team that delivered Aurora MySQL Fast Restart to dramatically improve fleet availability. Reduced database engine restart times by 24x — from 120 seconds down to under 5 seconds at P98.5 and under 10 seconds at P99 for customer workloads.</p>
+                <p>Led the team that delivered Aurora MySQL Fast Restart to dramatically improve fleet availability. Reduced database engine restart times by 24x for the slowest restarts — from 120 seconds down to under 5 seconds at P99 — by deferring boot-time verification until after startup, with on-demand validation of memory-map contents.</p>
+                <p>AWS's announcement cites up to 65% faster restarts, a median figure. The 24x applies to the slowest restarts at P99, which dropped from 120s to under 5s.</p>
                 <div class="tech-tags" style="margin-bottom: 1.5rem;">
                     <span class="tech-tag">Aurora MySQL</span>
                     <span class="tech-tag">Fast Restart</span>
                     <span class="tech-tag">High Availability</span>
                     <span class="tech-tag">Fleet Operations</span>
-                    <span class="tech-tag">P99 &lt;10s</span>
+                    <span class="tech-tag">P99 &lt;5s</span>
                 </div>
                 <p><a href="https://aws.amazon.com/about-aws/whats-new/2023/10/amazon-aurora-mysql-reduce-database-restart-time/" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 600;">📄 AWS Launch Announcement →</a></p>
             </div>
@@ -384,6 +388,19 @@
                     <span class="tech-tag">OLTP + OLAP</span>
                 </div>
                 <p><a href="https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-mysql-parallel-query.html" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 600;">📄 Aurora MySQL Parallel Query Documentation →</a></p>
+            </div>
+
+            <div class="card" style="margin-top: 2rem; border-left: 4px solid var(--accent);">
+                <h3>🛰️ AutoRCA — Autonomous Operations for RDS/Aurora (2024–present)</h3>
+                <p>Authored the 2024 strategy for a virtual operator that handles routine operational work on its own, so engineers are paged only for genuinely new problems. AutoRCA delivers it as a self-improving platform for production incidents, fleet crashes, and test failures.</p>
+                <p>The approach is deterministic first, AI only where no runbook exists, and autonomy earned one validated skill at a time. Built once and onboarded by any component team, it points toward self-healing database operations at AWS scale, and toward an inner loop where a failing test becomes a reviewed fix instead of a stuck investigation.</p>
+                <div class="tech-tags" style="margin-bottom: 0;">
+                    <span class="tech-tag">Virtual Operator</span>
+                    <span class="tech-tag">Agentic AI</span>
+                    <span class="tech-tag">Human-in-the-Loop</span>
+                    <span class="tech-tag">Self-Healing Operations</span>
+                    <span class="tech-tag">Developer Inner Loop</span>
+                </div>
             </div>
 
             <div class="card" style="margin-top: 2rem; border-left: 4px solid var(--secondary);">
@@ -522,12 +539,12 @@
             <div class="contact-card">
                 <div class="contact-icon">📄</div>
                 <h4>Resume</h4>
-                <a href="YUGANDHAR REDDYW.pdf" download>Resume (PDF)</a>
+                <a href="resume.html" target="_blank" rel="noopener">View</a> · <a href="YUGANDHAR REDDYW.pdf" download>PDF</a>
             </div>
             <div class="contact-card">
                 <div class="contact-icon">📋</div>
                 <h4>Profile</h4>
-                <a href="KYR_timeline_profile.pdf" download>Profile (PDF)</a>
+                <a href="profile.html" target="_blank" rel="noopener">View</a> · <a href="KYR_timeline_profile.pdf" download>PDF</a>
             </div>
         </div>
     </section>

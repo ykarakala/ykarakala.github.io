@@ -12,8 +12,19 @@ Open `index.html` with a browser or use Live Server in VS Code.
 - `styles.css` — Design system (light/dark theme support)
 - `ykreddy.jpg` — Profile photo
 - `banner.png` — Link-preview image (Open Graph / Twitter card)
-- `YUGANDHAR REDDYW.pdf` — Downloadable resume
-- `KYR_timeline_profile.pdf` — Downloadable experience timeline
+- `resume.html` — Resume, viewable in a browser. Source of truth for `YUGANDHAR REDDYW.pdf`
+- `profile.html` — Career timeline, viewable in a browser. Source of truth for `KYR_timeline_profile.pdf`
+- `YUGANDHAR REDDYW.pdf`, `KYR_timeline_profile.pdf` — Downloadable PDFs generated from the HTML files. Don't edit them directly
+- `build-pdfs.sh` — Regenerates both PDFs from the HTML files
+- `profile-icons.png` — Icon row used by `profile.html`
+- `fonts/` — Carlito (OFL license), used by `profile.html` in browsers without Calibri
+
+## Updating the resume or profile
+
+1. Edit `resume.html` or `profile.html`. Never edit the PDFs.
+2. Run `./build-pdfs.sh`. It needs Google Chrome and Microsoft Word, whose bundled Century Gothic and Calibri fonts it uses.
+3. The script fails if the resume runs past 2 pages or the profile past 1 page. If it does, shorten the text and rerun.
+4. Commit the HTML and the regenerated PDF together.
 
 ## Features
 
@@ -21,7 +32,7 @@ Open `index.html` with a browser or use Live Server in VS Code.
 - Aurora-themed color palette
 - Responsive design
 - Embedded YouTube videos for featured launches
-- Downloadable resume and profile PDFs
+- Resume and profile as web pages and downloadable PDFs
 
 ## Deployment
 

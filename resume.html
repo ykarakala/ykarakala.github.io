@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yugandhar Reddy Resume</title>
+<!--
+  Source of truth for "YUGANDHAR REDDYW.pdf". Edit this file, then run
+  ./build-pdfs.sh to regenerate the PDF. The build fails if the resume
+  is longer than 2 pages.
+  The PDF uses Century Gothic from Microsoft Word's bundled fonts on this Mac.
+  Browsers without Century Gothic fall back to similar system fonts.
+-->
+<style>
+@font-face { font-family: "Resume Gothic"; font-weight: 400; font-style: normal;
+  src: local("Century Gothic"), url("file:///Applications/Microsoft%20Word.app/Contents/Resources/DFonts/Century%20Gothic.ttf"); }
+@font-face { font-family: "Resume Gothic"; font-weight: 700; font-style: normal;
+  src: local("Century Gothic Bold"), url("file:///Applications/Microsoft%20Word.app/Contents/Resources/DFonts/Century%20Gothic%20Bold.ttf"); }
+@font-face { font-family: "Resume Gothic"; font-weight: 400; font-style: italic;
+  src: local("Century Gothic Italic"), url("file:///Applications/Microsoft%20Word.app/Contents/Resources/DFonts/Century%20Gothic%20Italic.ttf"); }
+
+@page { size: Letter; margin: 0.4in 0.55in 0.4in 0.6in; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: "Resume Gothic", "Century Gothic", "Avenir Next", "Futura", sans-serif;
+  font-size: 10.4pt;
+  line-height: 1.36;
+  color: #595959;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+h1 {
+  font-size: 30pt;
+  font-weight: 700;
+  color: #1f1f1f;
+  margin: 0;
+  letter-spacing: 0.2pt;
+  line-height: 1.15;
+}
+.contact { margin: 8pt 0 0; color: #666; }
+h2 {
+  font-size: 11.2pt;
+  font-weight: 700;
+  color: #1f1f1f;
+  text-transform: uppercase;
+  margin: 14pt 0 2pt;
+}
+h3 {
+  font-size: 10.6pt;
+  font-weight: 700;
+  color: #1f1f1f;
+  margin: 8pt 0 1pt;
+  break-after: avoid;
+}
+.scope { font-style: italic; color: #404040; margin: 0 0 1pt; break-after: avoid; }
+p { margin: 0; }
+.competencies {
+  display: grid;
+  grid-template-columns: 144pt 108pt 144pt auto;
+  row-gap: 0;
+}
+ul { list-style: none; margin: 0; padding: 0 0 0 15pt; }
+li { break-inside: avoid; padding-left: 11pt; text-indent: -11pt; }
+li .b { display: inline-block; width: 11pt; text-indent: 0; color: #6b6b6b; }
+.education p { color: #1f1f1f; margin: 0 0 4pt; }
+.pdf-link { display: none; }
+
+/* Browser view only; the PDF uses the @page rules above. */
+@media screen {
+  html { background: #eef1f3; }
+  body { max-width: 8.5in; margin: 24px auto; padding: 0.5in 0.6in; background: #fff;
+         box-shadow: 0 2px 12px rgba(0,0,0,0.12); }
+  .pdf-link { display: block; text-align: right; font-size: 9.5pt; margin-bottom: 6pt; }
+  .pdf-link a { color: #1a8a7a; }
+}
+@media screen and (max-width: 8.6in) {
+  body { margin: 0; padding: 20px 16px; box-shadow: none; font-size: 10pt; }
+  h1 { font-size: 24pt; }
+  .competencies { grid-template-columns: 1fr 1fr; }
+}
+</style>
+</head>
+<body>
+
+<p class="pdf-link"><a href="index.html">← Portfolio</a> · <a href="YUGANDHAR%20REDDYW.pdf" download>Download PDF</a></p>
+<h1>YUGANDHAR REDDY</h1>
+<p class="contact">(408) 569 1265 | yugreddy@gmail.com | www.linkedin.com/in/yugreddy</p>
+
+<h2>Summary</h2>
+<p>An accomplished leader with over 25 years of proven experience in building cloud infrastructure, compute, database, and storage technologies to drive a simplified user experience at scale. Creates and fosters an environment that leads to a highly engaged and productive engineering workforce that lives the value of non-stop service. Manages diverse global teams by hiring and mentoring adept leaders and principal engineers to meet customer-obsessed and highly available cloud services.</p>
+
+<h2>Competencies</h2>
+<div class="competencies">
+  <span>Cloud Infrastructure</span><span>AWS Aurora MySQL</span><span>Databases &amp; File systems</span><span>DevOps &amp; Pipelines</span>
+  <span>Operations Excellence</span><span>Simplicity/UI</span><span>Upgrades &amp; Availability</span><span>SRE Management</span>
+  <span>Compute Serverless</span><span>Strategic Planning</span><span>Parallel Query &amp; Exports</span><span>Aurora Streams</span>
+</div>
+
+<h2>Experience</h2>
+
+<h3>Head of Engineering, Aurora MySQL, Amazon Web Services, Dec 2021 – Present</h3>
+<p class="scope">Lead 50+ engineers and 3 engineering managers in the SF Bay Area and Berlin</p>
+<ul>
+  <li><span class="b">•</span>Led Aurora MySQL Serverless v2 delivery, helping build a $1B+ service business. It scales database compute up and down in fine-grained steps to match each workload, and automatic pause and resume scales idle databases to zero.</li>
+  <li><span class="b">•</span>Enabled team to deliver in-place migration service from ASv1 (Aurora Serverless V1) to ASv2</li>
+  <li><span class="b">•</span>Cut Aurora MySQL engine restart time 24x for the slowest restarts (P99: 120s to under 5s) by deferring boot-time verification until after startup, with on-demand validation of memory-map contents</li>
+  <li><span class="b">•</span>Delivered Parallel Export feature with 100–300x speed by leveraging Parallel Query architecture to seed the Aurora DB for the Redshift ZeroETL service enablement followed by Aurora streams for the automated incremental data stream paradigm.</li>
+  <li><span class="b">•</span>Executed and delivered a Zero Downtime (ZD) mechanism for the seamless upgrade in less than 10 seconds at P99 for 10M+ AWS Aurora Database servers</li>
+  <li><span class="b">•</span>Delivered the Aurora MySQL integration with Kiro Powers (2026), an agentic AI approach that lets developers run database operations and guided RDS-to-Aurora MySQL migrations in natural language, with near-zero-downtime cutover</li>
+  <li><span class="b">•</span>Delivered Transactional Minor Version Upgrade (txmvu) feature and workflows to automated recovery for the incompatible community MySQL version upgrade failures</li>
+  <li><span class="b">•</span>Automated Community MySQL to Aurora MySQL code merge integration to maintain the currency compatibility for the database security, durability, and availability features</li>
+  <li><span class="b">•</span>Conserved $6M per annum in immediate infrastructure CapEX with the automated canary optimizations driven by E2E service telemetry and observability</li>
+  <li><span class="b">•</span>Cut storage-node CapEx 28% by shrinking the page-write service's memory footprint 28%. Memory had capped the RPC connections, and so the 10 GB data segments, that each node could host.</li>
+  <li><span class="b">•</span>Authored the 2024 virtual-operator strategy for RDS/Aurora and co-lead AutoRCA, a self-improving platform that resolves production incidents, crashes and test failures autonomously, reducing 56% of the Aurora MySQL operations burden. Championing its automated inner loop for test failures across the DBS organization, from triage to a reviewed fix.</li>
+  <li><span class="b">•</span>Wrote the strategy for follow-the-sun on-call across the Aurora MySQL service and drove its adoption with my teams in the SF Bay Area and Berlin and with site leaders in Toronto, Bangalore and Seattle, outside my reporting line. Set up training so engineers at every site could share 24-hour coverage in 8-hour shifts.</li>
+  <li><span class="b">•</span>Maintained operational excellence by implementing regular COE (correction of errors)</li>
+  <li><span class="b">•</span>Established a team to deliver the Aurora MySQL limitless database beta-solution through the multi-shard and multi-router scale-out architecture</li>
+</ul>
+
+<h3>Senior Director, HCI (Hyper Converged Infrastructure) Eng, NetApp, Inc, Apr 2016 – Nov 2021</h3>
+<p class="scope">Led 160+ engineers through 2 directors across HCI and SRE engineering, including the 50+ HCI team (3 senior managers) behind a $250M+ business</p>
+<ul>
+  <li><span class="b">•</span>Headed HCC (Hybrid Cloud Control) solution to manage simplified scale-out deployments, automated upgrades, continuous security updates, and support bundle collections.</li>
+  <li><span class="b">•</span>Enabled and executed customer strategy for Hybrid Cloud Migrations from Private to Public Cloud using Cloud Volume ONTAP (CVO) as Storage as a Service (SaaS) through Data Fabric</li>
+  <li><span class="b">•</span>Built an AWS-based SaaS data log streaming service for the Active IQ platform for the telemetry data, enterprise customer incidents, analytics, and dashboards to serve 8K+ HCI cluster deployments</li>
+  <li><span class="b">•</span>Guided SRE Ops in supporting Infrastructure products such as Hyper Converged Infrastructure (HCI), Cloud Volume Services (CVS) at Azure and GCP, and Cloud ONTAP (SaaS) at AWS</li>
+  <li><span class="b">•</span>Integrated vSphere 7.0 support into the HCI manageability portfolio and conducted performance benchmarks to meet customer scale-out requirements</li>
+  <li><span class="b">•</span>Avoided 80% of cluster faults and performance hotspots by predicting storage failures based on SMART telemetry analytics through bin-syncing feature in the HCI distributed architecture</li>
+  <li><span class="b">•</span>Reduced 90% of regressions in the field with left-shift automated suites QA paradigm through continuous integration and delivery (CI/CDs)</li>
+  <li><span class="b">•</span>Established incident command control, quality deliverables, lessons learn plan (LLP) culture to achieve 5-9’s availability for cloud operations through improved reliability and simplicity</li>
+  <li><span class="b">•</span>Automated cloud service incidents and provisioning alerts to drive operational excellence while improving reliability and resiliency for 5-9’s availability</li>
+</ul>
+
+<h3>Director, Continuous Product Engineering, NetApp, Inc, Jan 2001 – Apr 2016 (multiple positions)</h3>
+<p class="scope">As Director (2011–2016), led a 60+ person CPE organization running 24x7 SRE operations and supporting NetApp's $6B enterprise primary storage business</p>
+<ul>
+  <li><span class="b">•</span>Operated $2B revenue portfolio for ONTAP maintenance delivery through the product life cycle by managing financial budgets to a predefined operating model and P&amp;L support</li>
+  <li><span class="b">•</span>Introduced resiliency checksum feature into ONTAP file systems to identify and prevent enterprise customer Data Unavailability (DU) and Data Loss (DL) incidents.</li>
+  <li><span class="b">•</span>Accelerated $100M additional revenue by establishing Dedupe and Compression capacity calculator to validate and show clients the improved data compression ROI while maintaining performance.</li>
+  <li><span class="b">•</span>Built a team to deliver AIQ PAS (Performance Analytics Service) to provide Grafana-based operational analytics to the customers while enabling support to conduct quick diagnosis</li>
+  <li><span class="b">•</span>Automated performance signatures (ML) to drive field case analysis to improve CSAT and reduce 30% operational cost of customer performance incidents</li>
+  <li><span class="b">•</span>Influenced cross-functional organizations to build a predictable half-yearly Release Model with the focus on Customer First principles to meet the enterprise customer maintenance window</li>
+  <li><span class="b">•</span>Engineered incident-based analytics (Machine Learning) for auto-routing of technical cases directly into L2 vs L1 support to improve 30% of CSAT and saved $2M per annum</li>
+  <li><span class="b">•</span>Delivered automated HA Cluster takeover and giveback features to improve availability of the enterprise solutions to 5-9's in the field and reduced 60% P1 disruption incidents</li>
+</ul>
+
+<h2>Education</h2>
+<div class="education">
+  <p>Master of Science, Electrical &amp; Computer Engineering</p>
+  <p>Bachelor of Science, Electrical &amp; Electronics Engineering</p>
+</div>
+
+</body>
+</html>
