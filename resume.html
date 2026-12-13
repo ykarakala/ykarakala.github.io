@@ -60,7 +60,7 @@ p { margin: 0; }
   grid-template-columns: 144pt 108pt 144pt auto;
   row-gap: 0;
 }
-ul { list-style: none; margin: 0; padding: 0 0 0 15pt; }
+ul { list-style: none; margin: 0; padding: 0; }
 li { break-inside: avoid; padding-left: 11pt; text-indent: -11pt; }
 li .b { display: inline-block; width: 11pt; text-indent: 0; color: #6b6b6b; }
 .education p { color: #1f1f1f; margin: 0 0 4pt; }
@@ -101,8 +101,8 @@ li strong { color: #1f1f1f; font-weight: 700; }
 
 <h2>Core Competencies</h2>
 <ul class="skills">
-  <li><span class="b">•</span><strong>Systems:</strong> AWS Aurora, MySQL databases, NetApp storage, file systems (WAFL/ONTAP), <span class="nw">data integrity (DU/DL)</span>, HA failover</li>
-  <li><span class="b">•</span><strong>Cloud infrastructure:</strong> AWS Serverless, scale-out databases, microservices, multi-cloud storage, <span class="nw">non-disruptive upgrades</span></li>
+  <li><span class="b">•</span><strong>Systems:</strong> AWS Aurora, MySQL databases, NAS storage, NetApp HCI, WAFL/ONTAP</li>
+  <li><span class="b">•</span><strong>Cloud infrastructure:</strong> AWS Serverless, scale-out databases, microservices, multi-cloud storage, <span class="nw">upgrades at scale</span></li>
   <li><span class="b">•</span><strong>Performance &amp; efficiency:</strong> Tail latency, parallel data movement, CapEx optimization, benchmarking</li>
   <li><span class="b">•</span><strong>Reliability:</strong> SRE leadership, 5-9s availability, incident command, COE, left-shift quality, chaos testing</li>
   <li><span class="b">•</span><strong>Leadership:</strong> Global orgs (160+), growing managers and principal engineers, cross-org strategy, P&amp;L</li>
@@ -111,26 +111,26 @@ li strong { color: #1f1f1f; font-weight: 700; }
 <h2>Experience</h2>
 
 <h3>Head of Engineering, Aurora MySQL | Amazon Web Services | Palo Alto, CA | Dec 2021 – Present</h3>
-<p class="scope">Lead 50+ engineers and 3 engineering managers in the SF Bay Area and Berlin on Aurora MySQL, partnering with site leaders in Toronto, Bangalore, and Seattle.</p>
+<p class="scope">Lead 50+ engineers and 3 SDMs in the SF Bay Area and Berlin on Aurora MySQL.</p>
 <ul>
-  <li><span class="b">•</span>Shipped Aurora Serverless v2 features, including fine-grained in-place scaling and automatic pause and resume, behind $1B+ in Aurora revenue; partnered across teams to move 100K+ clusters in place from v1 to v2.</li>
+  <li><span class="b">•</span>Shipped Aurora Serverless, including fine-grained in-place scaling and automatic pause and resume, behind $1B+ in Aurora revenue; orchestrated the in-place migration of 100K+ clusters from v1 to v2.</li>
   <li><span class="b">•</span>Delivered the Zero Downtime (ZD) upgrade mechanism, which completes upgrades in under 10 seconds at P99 across 10M+ Aurora database servers, and set its roadmap and success metrics.</li>
   <li><span class="b">•</span>Sponsored the fix for long-standing PageWriter memory overuse. Fitting more 10 GB segments per node lowered storage-node memory and CapEx 28%.</li>
   <li><span class="b">•</span>Led Aurora Fast Restart: P99 engine restart time dropped 24x, from 120s to under 5s, by deferring boot-time verification until after startup and validating memory-map contents on demand.</li>
   <li><span class="b">•</span>Delivered Parallel Export at 100–300x speed, using Parallel Query across Aurora's distributed storage layer to seed data for Redshift ZeroETL.</li>
-  <li><span class="b">•</span>Drove an optimized data copy for homogeneous migrations into Aurora MySQL (8.4.10), parallelizing reads from S3 and EBS into Aurora's quorum-based storage; up to 21% faster copies in production data.</li>
+  <li><span class="b">•</span>Drove an optimized data copy for homogeneous migrations into Aurora MySQL, parallelizing reads from S3 and EBS into Aurora's quorum-based storage; up to 21% faster copies in production.</li>
   <li><span class="b">•</span>Stood up the quality team for the Aurora MySQL Limitless Database beta (multi-shard, multi-router).</li>
   <li><span class="b">•</span>Brought Aurora MySQL 8.4 to GA (4,000+ CRs, 6+ months, five geographies), closing a 5-year version currency gap and adding automated upgrade prechecks and Blue/Green upgrades.</li>
   <li><span class="b">•</span>Owned fleet stability after Serverless v2 GA; three hardening features reduced engine crashes 40%.</li>
   <li><span class="b">•</span>Saved $6M/year in CapEx with telemetry-driven canary optimizations.</li>
-  <li><span class="b">•</span>Wrote the 2024 virtual-operator strategy for RDS/Aurora and co-lead AutoRCA, a platform that resolves incidents, crashes, and test failures without an operator; it has reduced Aurora MySQL operations burden 56%.</li>
+  <li><span class="b">•</span>Wrote the strategy for AutoRCA, an RDS/Aurora platform that resolves incidents, crashes, and test failures without an operator; it has reduced Aurora MySQL operations burden 56%.</li>
   <li><span class="b">•</span>Built a left-shift quality culture: automated check-in gates, commit-blame/revert, performance benchmarks, chaos and stress testing, and regular COE and mini-COE reviews.</li>
-  <li><span class="b">•</span>Resolved 150+ customer escalations, 50+ of them with Fortune-10 enterprises.</li>
+  <li><span class="b">•</span>Led with customer obsession through 150+ escalations, 50+ of them with Fortune-10 enterprises.</li>
   <li><span class="b">•</span>Delivered an RDS-wide operational excellence analytics platform used by 60+ teams, and the Aurora MySQL + Kiro Powers integration for natural-language database operations.</li>
 </ul>
 
 <h3>Senior Director, HCI / SRE Engineering | NetApp, Inc. | Sunnyvale, CA | Apr 2016 – Nov 2021</h3>
-<p class="scope">Led manageability and SRE engineering for NetApp HCI, a scale-out block storage and compute platform: 160+ engineers through 2 directors in the US, EMEA, and APAC, including the 50+ person HCI team (3 senior managers) behind a $250M+ HCI software portfolio.</p>
+<p class="scope">Led manageability and SRE engineering for NetApp HCI, a scale-out block storage and compute platform: 160+ engineers through 2 directors in the US, EMEA, and APAC, plus a $250M+ HCI software portfolio.</p>
 <ul>
   <li><span class="b">•</span>Avoided 80% of cluster faults and performance hotspots by predicting storage failures from SMART telemetry (bin-syncing) across the HCI distributed architecture.</li>
   <li><span class="b">•</span>Ran SRE operations for Cloud Volumes Service on Google Cloud and Azure and Cloud Volumes ONTAP on AWS, and delivered PaaS storage on Azure and Google Cloud.</li>
@@ -142,7 +142,7 @@ li strong { color: #1f1f1f; font-weight: 700; }
 </ul>
 
 <h3>Director, Continuous Product Engineering | NetApp, Inc. | Sunnyvale, CA | Jan 2001 – Apr 2016</h3>
-<p class="scope">Promoted from Senior Engineer (NAS/WAFL) to Manager, Senior Manager (EPS), and Director (CPE). As Director (2011–2016), led a 60+ person CPE organization running 24x7 SRE operations for NetApp's $6B enterprise primary storage business.</p>
+<p class="scope">Promoted from Senior Engineer (NAS/WAFL) to Manager, Senior Manager (EPS), and Director (CPE). As Director (2011–2016), led a 60+ person CPE team maintaining NetApp's $6B enterprise storage business.</p>
 <ul>
   <li><span class="b">•</span>Developed WAFL hardening, snapshot recovery, and resiliency features, led data corruption analysis, and enabled OSSV backup/restore and secondary-storage migration.</li>
   <li><span class="b">•</span>Introduced a resiliency checksum in ONTAP file systems to catch and prevent customer data unavailability and data loss (DU/DL).</li>
