@@ -66,6 +66,7 @@ li .b { display: inline-block; width: 11pt; text-indent: 0; color: #6b6b6b; }
 .education p { color: #1f1f1f; margin: 0 0 4pt; }
 .tagline { margin: 4pt 0 0; font-weight: 700; color: #1f1f1f; }
 .tagline + .contact { margin-top: 3pt; }
+.contact a { color: inherit; text-decoration: none; }
 li strong { color: #1f1f1f; font-weight: 700; }
 .skills li { padding-left: 11pt; }
 .pdf-link { display: none; }
@@ -77,6 +78,8 @@ li strong { color: #1f1f1f; font-weight: 700; }
          box-shadow: 0 2px 12px rgba(0,0,0,0.12); }
   .pdf-link { display: block; text-align: right; font-size: 9.5pt; margin-bottom: 6pt; }
   .pdf-link a { color: #1a8a7a; }
+  .contact a { color: #1a8a7a; }
+  .contact a:hover { text-decoration: underline; }
 }
 @media screen and (max-width: 8.6in) {
   body { margin: 0; padding: 20px 16px; box-shadow: none; font-size: 10pt; }
@@ -89,16 +92,16 @@ li strong { color: #1f1f1f; font-weight: 700; }
 
 <p class="pdf-link"><a href="index.html">← Portfolio</a> · <a href="YUGANDHAR%20REDDYW.pdf" download>Download PDF</a></p>
 <h1>YUGANDHAR REDDY</h1>
-<p class="tagline">Engineering Leader — Distributed Storage &amp; Cloud Infrastructure</p>
-<p class="contact">(408) 569 1265 | yugreddy@gmail.com | www.linkedin.com/in/yugreddy</p>
+<p class="tagline">Head of Engineering — Distributed Databases, Storage &amp; Cloud Infrastructure</p>
+<p class="contact"><a href="tel:+14085691265">(408) 569 1265</a> | <a href="mailto:yugreddy@gmail.com">yugreddy@gmail.com</a> | <a href="https://www.linkedin.com/in/yugreddy" target="_blank" rel="noopener">www.linkedin.com/in/yugreddy</a></p>
 
 <h2>Summary</h2>
-<p>Engineering leader with 25+ years building storage, file system, and cloud infrastructure at scale. Started as a WAFL file system engineer at NetApp and grew through 17 years of storage engineering leadership, most recently as Senior Director leading 160+ engineers across the US, EMEA, and APAC. Since 2021, Head of Engineering for AWS Aurora MySQL, a multi-billion-dollar cloud database service whose compute runs on a distributed storage layer across millions of servers. Builds high-quality, fast-shipping engineering cultures. Grew 20 engineers into managers, 10 into principal engineers, 6 managers into senior managers, and 2 into directors; kept attrition under 5%, in the top 0.5% of leaders for retention at NetApp and AWS.</p>
+<p>Head of Engineering with 25+ years building distributed databases, storage, and cloud infrastructure at scale. Started as a WAFL file system engineer at NetApp and grew through 17 years of storage engineering leadership, most recently as Senior Director leading 160+ engineers across the US, EMEA, and APAC. Since 2021, Head of Engineering for AWS Aurora MySQL, a multi-billion-dollar cloud database service whose compute runs on a distributed storage layer across millions of servers. Builds high-quality, fast-shipping engineering cultures. Grew 20 engineers into managers, 10 into principal engineers, 6 managers into senior managers, and 2 into directors; kept attrition under 5%, in the top 0.5% of leaders for retention at NetApp and AWS.</p>
 
 <h2>Core Competencies</h2>
 <ul class="skills">
   <li><span class="b">•</span><strong>Storage:</strong> File systems (WAFL/ONTAP), block storage management, data integrity (DU/DL), HA failover</li>
-  <li><span class="b">•</span><strong>Cloud infrastructure:</strong> Planet-scale fleets, non-disruptive upgrades, serverless, multi-cloud storage</li>
+  <li><span class="b">•</span><strong>Cloud infrastructure:</strong> AWS-scale fleets, non-disruptive upgrades, serverless, multi-cloud storage</li>
   <li><span class="b">•</span><strong>Performance &amp; efficiency:</strong> Tail latency, parallel data movement, CapEx optimization, benchmarking</li>
   <li><span class="b">•</span><strong>Reliability:</strong> SRE leadership, 5-9s availability, incident command, COE, left-shift quality, chaos testing</li>
   <li><span class="b">•</span><strong>Leadership:</strong> Global orgs (160+), growing managers and principal engineers, cross-org strategy, P&amp;L</li>
@@ -109,15 +112,15 @@ li strong { color: #1f1f1f; font-weight: 700; }
 <h3>Head of Engineering, Aurora MySQL — Amazon Web Services | Palo Alto, CA | Dec 2021 – Present</h3>
 <p class="scope">Lead 50+ engineers and 3 engineering managers in the SF Bay Area and Berlin on Aurora MySQL, partnering with site leaders in Toronto, Bangalore, and Seattle.</p>
 <ul>
+  <li><span class="b">•</span><strong>Elastic compute:</strong> Shipped Aurora Serverless v2 features (fine-grained in-place scaling, automatic pause and resume) behind $1B+ in Aurora revenue; partnered across teams to migrate 100K+ clusters in place from v1 to v2.</li>
   <li><span class="b">•</span><strong>Fleet-wide zero-downtime upgrades:</strong> Delivered the Zero Downtime (ZD) upgrade mechanism, completing upgrades in under 10 seconds at P99 for 10M+ Aurora database servers; defined the roadmap and success metrics.</li>
   <li><span class="b">•</span><strong>Storage-node efficiency:</strong> Sponsored the team that fixed long-standing PageWriter memory overuse, cutting memory footprint and storage-node CapEx 28% by fitting more 10 GB segments per node.</li>
   <li><span class="b">•</span><strong>Availability and performance:</strong> Led Aurora Fast Restart, cutting P99 engine restart latency 24x (120s to under 5s) by deferring boot-time verification until after startup, with on-demand memory-map validation.</li>
   <li><span class="b">•</span><strong>Large-scale data movement:</strong> Delivered Parallel Export at 100–300x speed by leveraging the Parallel Query architecture across Aurora's distributed storage layer to seed Aurora data for Redshift ZeroETL.</li>
   <li><span class="b">•</span><strong>Faster migrations:</strong> Drove an optimized data copy for homogeneous migrations into Aurora MySQL (8.4.10), parallelizing reads from S3 and EBS into Aurora&#39;s quorum-based storage; up to 21% faster copies in production data.</li>
-  <li><span class="b">•</span><strong>Elastic compute:</strong> Shipped Aurora Serverless v2 features (fine-grained in-place scaling, automatic pause and resume) behind $1B+ in Aurora revenue; partnered across teams to migrate 100K+ clusters in place from v1 to v2.</li>
   <li><span class="b">•</span><strong>Scale-out architecture:</strong> Stood up the quality team for the Aurora MySQL Limitless Database beta, a multi-shard, multi-router scale-out architecture.</li>
   <li><span class="b">•</span><strong>Major release delivery:</strong> Drove Aurora MySQL 8.4 GA (4,000+ CRs, 6+ months, five geographies), closing a 5-year version currency gap and adding automated upgrade prechecks and Blue/Green upgrades.</li>
-  <li><span class="b">•</span><strong>Fleet stability:</strong> Owned fleet stability after Serverless v2 GA; drove three hardening patches that cut engine crashes 40%.</li>
+  <li><span class="b">•</span><strong>Fleet stability:</strong> Owned fleet stability after Serverless v2 GA; drove three hardening features that cut engine crashes 40%.</li>
   <li><span class="b">•</span><strong>Cost and operations:</strong> Saved $6M/year in CapEx through telemetry-driven canary optimizations; authored the 2024 virtual-operator strategy for RDS/Aurora and co-lead AutoRCA, a self-improving platform that resolves incidents, crashes, and test failures autonomously, cutting Aurora MySQL operations burden 56%.</li>
   <li><span class="b">•</span><strong>Quality culture:</strong> Built a left-shift quality culture (automated check-in gates, commit-blame/revert, performance benchmarks, chaos and stress testing) with regular COE and mini-COE reviews.</li>
   <li><span class="b">•</span><strong>Customer obsession:</strong> Drove 150+ escalations to resolution, including 50+ Fortune-10 enterprises.</li>
