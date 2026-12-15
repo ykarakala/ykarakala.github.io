@@ -35,14 +35,14 @@
       ]
     }
     </script>
-    <style>html { scroll-behavior: smooth; }</style>
+    <style>html { scroll-behavior: smooth; scroll-padding-top: 72px; }</style>
 </head>
 <body>
     <!-- Navigation -->
     <nav>
         <div class="nav-bar">
             <span class="nav-logo"><a href="#home">YR</a></span>
-            <button class="hamburger" id="hamburger" aria-label="Toggle menu">☰</button>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-controls="navLinks" aria-expanded="false">☰</button>
         </div>
         <ul id="navLinks">
             <li><a href="#about">About</a></li>
@@ -273,7 +273,7 @@
                     <span class="tech-tag">Global Database</span>
                     <span class="tech-tag">Mixed Configuration</span>
                 </div>
-                <p><a href="https://aws.amazon.com/blogs/aws/amazon-aurora-serverless-v2-is-generally-available-instant-scaling-for-demanding-workloads/" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 600;">📄 Read the AWS Blog Post →</a></p>
+                <p><a href="https://aws.amazon.com/blogs/aws/amazon-aurora-serverless-v2-is-generally-available-instant-scaling-for-demanding-workloads/" target="_blank" rel="noopener" class="blog-link" style="color: var(--primary); font-weight: 600;">📄 Read the AWS Blog Post →</a></p>
                 <div class="grid-2" style="margin-top: 1.5rem;">
                     <div>
                         <p style="font-weight: 600; color: var(--text-dark); margin-bottom: 0.5rem;">🎬 Overview</p>
@@ -304,7 +304,7 @@
                     <span class="tech-tag">TLS Enforcement</span>
                     <span class="tech-tag">AWS DMS Certified</span>
                 </div>
-                <p><a href="https://aws.amazon.com/blogs/database/amazon-aurora-mysql-8-4-is-now-generally-available/" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 600;">📄 Read the AWS Database Blog Post →</a></p>
+                <p><a href="https://aws.amazon.com/blogs/database/amazon-aurora-mysql-8-4-is-now-generally-available/" target="_blank" rel="noopener" class="blog-link" style="color: var(--primary); font-weight: 600;">📄 Read the AWS Database Blog Post →</a></p>
             </div>
 
             <div class="card" style="margin-top: 2rem;">
@@ -337,7 +337,7 @@
                 </div>
                 <div style="display: flex; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 1.5rem;">
                     <p><a href="https://aws.amazon.com/about-aws/whats-new/2026/05/amazon-aurora-mysql-kiro-powers/" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 600;">📣 AWS What's New Announcement →</a></p>
-                    <p><a href="https://aws.amazon.com/blogs/database/guide-your-amazon-aurora-mysql-migration-with-kiro-powers/" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 600;">📄 Read the AWS Database Blog Post →</a></p>
+                    <p><a href="https://aws.amazon.com/blogs/database/guide-your-amazon-aurora-mysql-migration-with-kiro-powers/" target="_blank" rel="noopener" class="blog-link" style="color: var(--primary); font-weight: 600;">📄 Read the AWS Database Blog Post →</a></p>
                     <p><a href="https://awslabs.github.io/mcp/servers/mysql-mcp-server" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 600;">📚 Aurora MySQL MCP Server Docs →</a></p>
                 </div>
                 <div style="margin-top: 0.5rem;">
@@ -360,7 +360,7 @@
                     <span class="tech-tag">SQL Integration</span>
                     <span class="tech-tag">Foundation Models</span>
                 </div>
-                <p><a href="https://aws.amazon.com/blogs/database/integrate-amazon-aurora-mysql-and-amazon-bedrock-using-sql/" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 600;">📄 Read the AWS Blog Post →</a></p>
+                <p><a href="https://aws.amazon.com/blogs/database/integrate-amazon-aurora-mysql-and-amazon-bedrock-using-sql/" target="_blank" rel="noopener" class="blog-link" style="color: var(--primary); font-weight: 600;">📄 Read the AWS Blog Post →</a></p>
             </div>
 
             <div class="card" style="margin-top: 2rem;">
@@ -574,16 +574,32 @@
         // Hamburger menu
         const hamburger = document.getElementById('hamburger');
         const navLinks = document.getElementById('navLinks');
+        const navEl = document.querySelector('nav');
+
+        function setMenu(open) {
+            navLinks.classList.toggle('open', open);
+            hamburger.textContent = open ? '✕' : '☰';
+            hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
         hamburger.addEventListener('click', () => {
-            navLinks.classList.toggle('open');
-            hamburger.textContent = navLinks.classList.contains('open') ? '✕' : '☰';
+            setMenu(!navLinks.classList.contains('open'));
         });
         // Close menu on link click
         navLinks.querySelectorAll('a').forEach(a => {
-            a.addEventListener('click', () => {
-                navLinks.classList.remove('open');
-                hamburger.textContent = '☰';
-            });
+            a.addEventListener('click', () => setMenu(false));
+        });
+        // Close on Escape, return focus to the toggle
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && navLinks.classList.contains('open')) {
+                setMenu(false);
+                hamburger.focus();
+            }
+        });
+        // Close on a tap/click outside the nav
+        document.addEventListener('click', (e) => {
+            if (navLinks.classList.contains('open') && !navEl.contains(e.target)) {
+                setMenu(false);
+            }
         });
 
         // Theme toggle
@@ -599,7 +615,6 @@
         });
 
         // Nav color change on scroll past hero
-        const navEl = document.querySelector('nav');
         const heroEl = document.querySelector('.hero');
         window.addEventListener('scroll', () => {
             if (heroEl && window.scrollY > heroEl.offsetHeight - navEl.offsetHeight) {
